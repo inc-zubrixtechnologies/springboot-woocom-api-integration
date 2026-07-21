@@ -1,0 +1,16 @@
+server:
+  port: 8080
+
+app:
+  perfex:
+    base-url: https://crmindia.zubrixtechnologies.com/api
+    auth-token: eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ1c2VyIjoicGYtZGV2LXVzZXIiLCJuYW1lIjoiWnVicml4IERldmVsb3BlciIsIkFQSV9USU1FIjoxNzgyMzEzNTMwfQ.OnaN1xDO15EhHLL08odF4vq8t4d12yaH08MiUn_FmkI
+  woocommerce:
+    secret: secret123
+
+logging:
+  level:
+    root: INFO
+    com.zubrix.automation: DEBUG
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss} [%thread] %-5level %logger{36} - %msg%n"
