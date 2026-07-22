@@ -3,10 +3,10 @@ server:
 
 app:
   perfex:
-    base-url: https://crmindia.zubrixtechnologies.com/api
-    auth-token: eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ1c2VyIjoicGYtZGV2LXVzZXIiLCJuYW1lIjoiWnVicml4IERldmVsb3BlciIsIkFQSV9USU1FIjoxNzgyMzEzNTMwfQ.OnaN1xDO15EhHLL08odF4vq8t4d12yaH08MiUn_FmkI
+    base-url: 
+    auth-token: 
   woocommerce:
-    secret: secret123
+    secret: 
 
 logging:
   level:
