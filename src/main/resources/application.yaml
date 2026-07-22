@@ -3,10 +3,10 @@ server:
 
 app:
   perfex:
-    base-url: ${PERFEX_BASE_URL}
-    auth-token: ${PERFEX_AUTH_TOKEN}
+    base-url:
+    auth-token:
   woocommerce:
-    secret: ${WOOCOMMERCE_SECRET}
+    secret:
 
 logging:
   level:
